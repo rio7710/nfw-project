@@ -1,0 +1,31 @@
+### 사용자 등록
+POST http://localhost:5000/api/users
+Content-Type: application/json
+
+{
+  "name": "홍길동",
+  "email": "hong@example.com",
+  "password": "secure1234"
+}
+
+###
+
+### 로그인 요청 (토큰 받기)
+POST http://localhost:5000/api/users/login
+Content-Type: application/json
+
+{
+  "email": "hong@example.com",
+  "password": "secure1234"
+}
+
+###
+
+### 사용자 목록 조회 (인증 필요)
+GET http://localhost:5000/api/users
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YWQ0NDdlY2NjNDQ2YzA5NTllM2RhOCIsImlhdCI6MTc1NjE5MjY3MCwiZXhwIjoxNzU2Nzk3NDcwfQ.99TvCPXFP9OXobXxrodPMwez50qUVvNiDYq3hhf7dPQ
+###
+### 사용자 정보 조회 (인증 필요)
+GET http://localhost:5000/api/users/me
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YWQ0NDdlY2NjNDQ2YzA5NTllM2RhOCIsImlhdCI6MTc1NjE5MjEyMSwiZXhwIjoxNzU2Nzk2OTIxfQ.EJ54VJhX0L6VGR1TWO1fZYsdddESAmBJcozgjWwWl8E
+###

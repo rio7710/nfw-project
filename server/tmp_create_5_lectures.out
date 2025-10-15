@@ -1,0 +1,14 @@
+1) create user testuser1756965758320@example.com
+Error Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'node-fetch' imported from d:\workSpace\NFW\server\tmp_create_5_lectures.js
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:255:9)
+    at packageResolve (node:internal/modules/esm/resolve:767:81)
+    at moduleResolve (node:internal/modules/esm/resolve:853:18)
+    at defaultResolve (node:internal/modules/esm/resolve:983:11)
+    at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:783:12)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:707:25)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:690:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:307:38)
+    at onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:646:36)
+    at TracingChannel.tracePromise (node:diagnostics_channel:344:14) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
